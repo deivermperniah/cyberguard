@@ -27,7 +27,7 @@
 
 - Todo el código cuelga del namespace global `window.CG`; no crear globales sueltas.
 - El contenido (textos, preguntas, evidencias...) vive en `js/data/`; la UI lo renderiza.
-- Si se agrega un archivo JS, añadirlo en `index.html` respetando el orden: `core` → `data` → `ui` → `main.js`.
+- Si se agrega un archivo JS, añadirlo en `index.html` respetando el orden: `core` → `data` → `core/achievements.js` (usa los logros de `data`) → `ui` → `main.js`.
 - Las fases se muestran con `CG.flow.show('fase')`; el avance y el redibujado del stepper con `CG.flow.next()` y `CG.flow.refresh()`.
 - Sumar karma siempre con `CG.karma.add(cantidad, elementoOrigen)`.
 - Usar las variables CSS ya definidas (colores neón, `--border-glow`, etc.) en vez de colores sueltos.
